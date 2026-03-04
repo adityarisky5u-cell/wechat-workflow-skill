@@ -1,0 +1,23 @@
+{
+  "name": "wechat-workflow",
+  "version": "1.0.0",
+  "description": "微信公众号创作工作流 - 从选题到发布的完整流程",
+  "main": "skill.md",
+  "author": "基于花叔 huashu-skills 方法论",
+  "license": "MIT",
+  "keywords": [
+    "wechat",
+    "公众号",
+    "内容创作",
+    "写作",
+    "AI",
+    "workflow"
+  ],
+  "claudeCode": {
+    "skillName": "wechat-workflow",
+    "displayName": "微信公众号创作工作流",
+    "command": "/wechat-workflow",
+    "category": "content-creation",
+    "tags": ["写作", "公众号", "内容创作", "工作流"]
+  }
+}

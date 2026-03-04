@@ -1,0 +1,28 @@
+# Editor backup files
+*~
+.*.swp
+.*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Output files (generated during workflow)
+素材库_*.md
+初稿_*.md
+审校_*.md
+最终_*.md
+*.png
+*.jpg
+*.jpeg
